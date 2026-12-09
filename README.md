@@ -1,6 +1,6 @@
 <div align="center">
 
-![Last Guardian Banner](media/banner.jpg)
+![Last Guardian Banner](media/banner.png)
 
 # 🛡️ LAST GUARDIAN
 
