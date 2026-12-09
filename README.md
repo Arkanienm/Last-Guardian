@@ -40,7 +40,7 @@ Combine runes, build your spell kit, and adapt your tactics to survive **21 rele
 
 | Combat & Spells | Boss Encounters |
 | :---: | :---: |
-| ![Ice Spell Combat](media/screen_ice.jpg) | ![Boss Fight Martial](media/screen_boss.jpg) |
+| ![Ice Spell Combat](media/screen_ice.png) | ![Boss Fight Martial](media/screen_boss.jpg) |
 | **Rune Table & Progression** | **Daytime Sanctuary & Relic** |
 | ![Rune Table UI](media/screen_runes.jpg) | ![Relic Daytime](media/screen_relic.jpg) |
 
