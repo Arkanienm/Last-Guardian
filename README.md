@@ -62,11 +62,14 @@ Built entirely in **Unreal Engine 5 (Blueprints)** with a focus on clean, modula
 | Input | Action |
 | :--- | :--- |
 | **WASD / Arrow Keys** | Move |
-| **Mouse** | Navigate menus / Select & Drop runes |
-| **1 – 5** | Cast equipped spells |
+| **Ctrl** | Crouch |
+| **C (while running)** | Slide |
+| **G** | Draw / Sheathe sword |
 | **M1 / M2** | Attack |
+| **1 – 5** | Cast equipped spells |
 | **E** | Interact with the environment (Rune Table, etc.) |
-| **Escape** | Pause |
+| **Mouse** | Navigate menus / Select & Drop runes |
+| **Escape** | Pause |Escape** | Pause |
 
 ---
 
