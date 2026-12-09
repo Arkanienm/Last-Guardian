@@ -62,6 +62,7 @@ Built entirely in **Unreal Engine 5 (Blueprints)** with a focus on clean, modula
 | Input | Action |
 | :--- | :--- |
 | **WASD / Arrow Keys** | Move |
+| **Space** | Jump |
 | **Ctrl** | Crouch |
 | **C (while running)** | Slide |
 | **G** | Draw / Sheathe sword |
