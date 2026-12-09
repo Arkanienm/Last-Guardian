@@ -48,12 +48,12 @@ Combine runes, build your spell kit, and adapt your tactics to survive **21 rele
 
 ## 🛠️ Technical Highlights
 
-Built entirely in **Unreal Engine 5 (Blueprints)** with a focus on clean, modular systems:
+Built in **Unreal Engine 5 (Blueprints)** using the **PaperZD** plugin for 2D/2.5D sprite animation, with a focus on clean, modular systems:
 
+- **2.5D Animation Pipeline (PaperZD Plugin):** Powered by the **PaperZD** plugin to manage 2D sprite animation state machines, combat transitions, animation notifies, and synchronized SFX triggers inside a 3D environment.
 - **Custom AI Architecture (No Behavior Tree):** Implemented a lightweight state machine inside `AIC_EnemyMaster` and `BP_AIEnemyMaster` using AI Perception (`OnTargetPerceptionUpdated`) and custom loops (`PursuitLoop`, `AttackingLoop`) to dynamically switch between targeting the Relic and chasing the player.
 - **Wave Manager & Attack Token System:** DataTable-driven wave spawner (`DT_Waves`) managing 21 nights, paired with an attack token system (`AskJeton` / `GiveJeton`) to coordinate enemy melee attacks and prevent unfair dogpiling.
 - **Progression & Persistence:** Full save/load integration for unlocked runes, equipped 5-slot spell bar, current night progression, and *Renaissance* balance.
-- **2.5D Pipeline:** Sprite animation state machines and SFX triggers managed via **PaperZD**.
 
 ---
 
