@@ -1,2 +1,84 @@
-# Last-Guardian
-Last Guardian is a 3D HD pixel art defense game where your magical mastery is all that stands between an ancient relic and total destruction.  Combine runes, build your spell kit, and adapt your tactics to survive relentless waves of enemies.
+<div align="center">
+
+![Last Guardian Banner](media/banner.jpg)
+
+# 🛡️ LAST GUARDIAN
+
+**A 3D HD Pixel Art Action-Defense Game built with Unreal Engine 5**
+
+[![Engine](https://img.shields.io/badge/Engine-Unreal%20Engine%205-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)](https://www.unrealengine.com/)
+[![Plugin](https://img.shields.io/badge/Animation-PaperZD-2b5b84?style=for-the-badge)](#)
+[![Status](https://img.shields.io/badge/Status-Early%20Alpha%20%2F%20Playtest-e5a93c?style=for-the-badge)](#)
+[![Itch.io](https://img.shields.io/badge/Play%20on-Itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://anojx-game.itch.io/last-guardian)
+
+</div>
+
+---
+
+## 📖 About The Game
+
+**Last Guardian** is a 3D HD pixel art defense game where your magical mastery is all that stands between an ancient relic and total destruction.
+
+Combine runes, build your spell kit, and adapt your tactics to survive **21 relentless nights** of enemy waves and boss encounters.
+
+<div align="center">
+  <img src="media/thunder.gif" alt="Thunder Spell Gameplay" width="750"/>
+</div>
+
+---
+
+## ✨ Key Features
+
+- 🔮 **Rune Table Customization:** Unlock and equip spells across 3 tiers using *Renaissance* currency to experiment with different loadouts and synergies.
+- 🛡️ **Defend the Relic:** Protect the ancient core at all costs—every hit counts!
+- 👾 **3D HD Pixel Art Style:** Detailed 2D sprites blended with modern 3D lighting, shadows, and post-processing.
+- ⚡ **Fast-Paced Gameplay:** Easy to pick up, challenging to master, featuring 3 distinct boss fights and escalating wave compositions.
+
+---
+
+## 📸 Screenshots
+
+| Combat & Spells | Boss Encounters |
+| :---: | :---: |
+| ![Ice Spell Combat](media/screen_ice.jpg) | ![Boss Fight Martial](media/screen_boss.jpg) |
+| **Rune Table & Progression** | **Daytime Sanctuary & Relic** |
+| ![Rune Table UI](media/screen_runes.jpg) | ![Relic Daytime](media/screen_relic.jpg) |
+
+---
+
+## 🛠️ Technical Highlights
+
+Built entirely in **Unreal Engine 5 (Blueprints)** with a focus on clean, modular systems:
+
+- **Custom AI Architecture (No Behavior Tree):** Implemented a lightweight state machine inside `AIC_EnemyMaster` and `BP_AIEnemyMaster` using AI Perception (`OnTargetPerceptionUpdated`) and custom loops (`PursuitLoop`, `AttackingLoop`) to dynamically switch between targeting the Relic and chasing the player.
+- **Wave Manager & Attack Token System:** DataTable-driven wave spawner (`DT_Waves`) managing 21 nights, paired with an attack token system (`AskJeton` / `GiveJeton`) to coordinate enemy melee attacks and prevent unfair dogpiling.
+- **Progression & Persistence:** Full save/load integration for unlocked runes, equipped 5-slot spell bar, current night progression, and *Renaissance* balance.
+- **2.5D Pipeline:** Sprite animation state machines and SFX triggers managed via **PaperZD**.
+
+---
+
+## 🎮 Controls
+
+| Input | Action |
+| :--- | :--- |
+| **WASD / Arrow Keys** | Move |
+| **Mouse** | Navigate menus / Select & Drop runes |
+| **1 – 5** | Cast equipped spells |
+| **M1 / M2** | Attack |
+| **E** | Interact with the environment (Rune Table, etc.) |
+| **Escape** | Pause |
+
+---
+
+## 🚀 Play & Download
+
+The playable Windows build is available on **[Itch.io](https://anojx-game.itch.io/last-guardian)** *(and will also be attached to the [GitHub Releases](../../releases) tab once the Shipping build is uploaded)*.
+
+---
+
+## 👤 Credits & Feedback
+
+This game is currently in **Playtest / Early Alpha**. If you find any bugs or have feedback on balance and gameplay, feel free to open an issue or leave a comment on Itch.io!
+
+- **Developer:** Anojx
+- **Engine:** Unreal Engine 5
