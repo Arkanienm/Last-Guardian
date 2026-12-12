@@ -78,6 +78,8 @@ Built in **Unreal Engine 5 (Blueprints)** using the **PaperZD** plugin for 2D/2.
 
 The playable Windows build is available on **[Itch.io](https://anojx-game.itch.io/last-guardian)** *(and will also be attached to the [GitHub Releases](../../releases) tab once the Shipping build is uploaded)*.
 
+Note for Windows users: Since this game is an unsigned indie project, Windows SmartScreen may display a warning the first time you launch it. Simply click “More info” and then “Run anyway.”
+
 ---
 
 ## 👤 Credits & Feedback
