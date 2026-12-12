@@ -74,6 +74,14 @@ Built in **Unreal Engine 5 (Blueprints)** using the **PaperZD** plugin for 2D/2.
 
 ---
 
+## 💾 Save File
+
+- Save Data Your progress is saved automatically and stored locally on your PC, outside the game folder: %LOCALAPPDATA%\LastGuardian\Saved\SaveGames
+- Updates: Your save files will be kept when you download a newer version of the game.
+- Reset progress: Simply delete the .sav files in the folder above to start a fresh run.
+
+---
+
 ## 🚀 Play & Download
 
 The playable Windows build is available on **[Itch.io](https://anojx-game.itch.io/last-guardian)** *(and will also be attached to the [GitHub Releases](../../releases) tab once the Shipping build is uploaded)*.
