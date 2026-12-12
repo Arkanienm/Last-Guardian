@@ -61,7 +61,7 @@ Built in **Unreal Engine 5 (Blueprints)** using the **PaperZD** plugin for 2D/2.
 
 | Input | Action |
 | :--- | :--- |
-| **WASD** | Move |
+| **WASD / ZQSD** | Move |
 | **Space** | Jump |
 | **Ctrl** | Crouch |
 | **C (while running)** | Slide |
